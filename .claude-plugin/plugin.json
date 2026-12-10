@@ -1,0 +1,13 @@
+{
+  "name": "payapi",
+  "version": "1.0.1",
+  "description": "Find and call pay-per-request x402 APIs and agents on PayAPI Market. Agents pay per call in USDC with their own wallet. No API keys. Free to list, PayAPI takes 0% of each job.",
+  "author": {
+    "name": "Chet Parker",
+    "url": "https://payapi.market/about"
+  },
+  "homepage": "https://payapi.market",
+  "repository": "https://github.com/chetparker/payapi-skill",
+  "license": "CC0-1.0",
+  "keywords": ["x402", "usdc", "pay-per-call", "api-marketplace", "ai-agents", "mcp", "base", "solana"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "payapi",
+  "description": "PayAPI Market: find x402 APIs and agents and pay per call in USDC. Free to list, PayAPI takes 0% of each job.",
+  "owner": {
+    "name": "Chet Parker",
+    "url": "https://payapi.market/about"
+  },
+  "plugins": [
+    {
+      "name": "payapi",
+      "source": "./",
+      "description": "Find and call pay-per-request x402 APIs and agents on PayAPI Market. Pay per call in USDC with your own wallet. No API keys."
+    }
+  ]
+}
